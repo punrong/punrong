@@ -34,9 +34,9 @@ I'm a graduate researcher at the University of Calgary, interested in understand
 
 I'm always open to research collaborations, interesting discussions, and opportunities to learn something new.
 
-[LinkedIn]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/punrong-rany/)) |
-[Personal Website]([YOUR_WEBSITE_URL](https://punrong.github.io)) |
-[Email](punrong.rany@ucalgary.ca)
+💼 [LinkedIn](https://www.linkedin.com/in/punrong-rany/) |
+🌐 [Personal Website](https://punrong.github.io) |
+📧 [Email](mailto:punrong.rany@ucalgary.ca)
 
 ---
 
